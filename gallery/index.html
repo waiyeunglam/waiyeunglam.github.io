@@ -3,7 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Gallery | Wai Yeung Lam</title>
+  <title>Geometry Gallery | Wai Yeung Lam</title>
+  <meta name="description" content="Explore discrete minimal surfaces, infinite circle patterns in the Weil–Petersson class, and an interactive GeoGebra construction.">
+  <link rel="canonical" href="https://waiyeunglam.github.io/gallery/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Wai Yeung Lam">
+  <meta property="og:title" content="Geometry Gallery | Wai Yeung Lam">
+  <meta property="og:description" content="Explore discrete minimal surfaces, infinite circle patterns in the Weil–Petersson class, and an interactive GeoGebra construction.">
+  <meta property="og:url" content="https://waiyeunglam.github.io/gallery/">
+  <meta property="og:image" content="https://waiyeunglam.github.io/assets/portrait.jpg">
+  <meta property="og:image:alt" content="Portrait of Wai Yeung Lam">
   <link rel="stylesheet" href="../assets/style.css">
   <script src="../assets/geometry.js" defer></script>
 </head>
@@ -14,15 +23,27 @@
       <a href="../">Home</a> <a href="../publications/">Publications</a> <a href="../gallery/" aria-current="page">Gallery</a> <a href="../slides/">Slides</a> <a href="../activities/">Activities</a>
     </nav>
   </header>
-  <main id="content" class="gallery">
+  <main tabindex="-1" id="content" class="gallery">
     <h1>Gallery</h1>
+    <section aria-labelledby="weil-petersson-circle-patterns">
+      <h2 id="weil-petersson-circle-patterns">Infinite circle patterns in the Weil–Petersson class</h2>
+      <p>These examples show how an infinite circle pattern can be deformed by changing its circle radii while keeping the intersection angles fixed. The Weil–Petersson condition requires the logarithmic changes in radii to have finite discrete Dirichlet energy.</p>
+      <div class="gallery-grid">
+        <img src="../assets/wp-uniformized.webp" alt="Uniformized circle pattern in the unit disk, with circles accumulating at the boundary" width="650" height="650" loading="lazy" decoding="async">
+        <img src="../assets/wp-deformation.webp" alt="A deformation of the circle pattern that preserves the right-angle intersections" width="1194" height="1250" loading="lazy" decoding="async">
+      </div>
+      <p>The uniformized pattern appears first, followed by a deformation. In both, the circles meet at right angles. The images are from Figures 1 and 2 of <a href="https://arxiv.org/abs/2603.09639">the preprint</a> and were generated with <a href="https://kenstephenson.webflow.io/software">Ken Stephenson’s CirclePack</a>.</p>
+    </section>
     <section><h2>Discrete minimal surfaces</h2><p>The figure below shows a small part of a discrete Ennerper surface. Its faces are all planar, hexagonal and noncovex (because of negative Gaussian curvature).</p><div class="gallery-grid"><img src="../assets/ennerper-surface-1.png" alt="Discrete Ennerper surface with planar, hexagonal faces" width="721" height="535"><img src="../assets/ennerper-surface-2.png" alt="Second view of the discrete Ennerper surface" width="389" height="332"></div></section>
 <section>
-<h2>Associated family of minimal surfaces</h2><p>The above shows a family of surfaces with planar faces. Their corresponding edges are parallel but lengths are changing. On every face, the <em>integrated mean curvature </em>vanishes. </p><p><br></p><p>W. Y. Lam. Discrete minimal surfaces: critical points of the area functional from integrable systems (2015). <a href="https://arxiv.org/abs/1510.08788">arXiv: 1510.08788</a>.</p><img src="../assets/associated-family.gif" alt="Animated family of discrete minimal surfaces" width="344" height="359">
+<h2>Associated family of minimal surfaces</h2><p>The above shows a family of surfaces with planar faces. Their corresponding edges are parallel but lengths are changing. On every face, the <em>integrated mean curvature </em>vanishes. </p><p><br></p><p>W. Y. Lam. Discrete minimal surfaces: critical points of the area functional from integrable systems (2015). <a href="https://arxiv.org/abs/1510.08788">arXiv: 1510.08788</a>.</p><video class="surface-video" width="344" height="360" controls playsinline preload="none"
+  poster="../assets/associated-family-poster.webp" aria-label="Animation of the associated family of discrete minimal surfaces">
+  <source src="../assets/associated-family.mp4" type="video/mp4">
+</video>
 </section>
 <section><h2>Circle patterns from bipartite graphs</h2><p>A biparite graph is immersed in the plane with cyclic faces, which yields a circle pattern. The dual graph is embeded as the centers of the circles. Fixing the centers, the red vertex can be moved around to obtain a 2-parameter family of circle patterns. One can try it in the Geogebra applet.</p><p>More details are in <em>Dimers and Circle patterns</em>. (2018). <a href="https://arxiv.org/abs/1810.05616">arXiv: 1810.05616</a></p> 
 <div class="applet" data-file="../assets/circle-patterns.ggb">
-  <img src="../assets/circle-patterns-preview.png" alt="Preview of the GeoGebra construction">
+  <img src="../assets/circle-patterns-preview.png" alt="Preview of the GeoGebra construction" loading="lazy" decoding="async">
   <button type="button" class="applet-trigger">Launch interactive GeoGebra applet</button>
   <div class="applet-view"></div>
   <p class="applet-status" role="status"></p>

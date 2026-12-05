@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://waiyeunglam.github.io/sitemap.xml
